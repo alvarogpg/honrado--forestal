@@ -1,0 +1,284 @@
+/* ============================================
+   HONRADO FORESTAL — About Page
+   ============================================ */
+
+/* === STORY === */
+.story { background: var(--paper); }
+.story-grid {
+  display: grid;
+  grid-template-columns: 1fr 1.2fr;
+  gap: 90px;
+  align-items: center;
+}
+.story-img {
+  position: relative;
+  height: 640px;
+  overflow: hidden;
+}
+.story-img img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+.story-img-mark {
+  position: absolute;
+  bottom: 32px;
+  left: 32px;
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  background: var(--paper);
+  padding: 20px 28px;
+  max-width: 280px;
+}
+.story-img-line {
+  width: 3px;
+  height: 36px;
+  background: var(--amber);
+}
+.story-img-mark strong {
+  font-family: var(--display);
+  font-size: 22px;
+  font-weight: 500;
+  color: var(--green-deep);
+  display: block;
+  line-height: 1;
+  margin-bottom: 4px;
+}
+.story-img-mark small {
+  font-size: 11px;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: var(--ink-soft);
+}
+
+.story-content .section-title { margin-bottom: 32px; }
+.story-lead {
+  font-family: var(--display);
+  font-size: 22px;
+  font-style: italic;
+  font-weight: 400;
+  line-height: 1.45;
+  color: var(--green-deep);
+  margin-bottom: 24px;
+}
+.story-content p {
+  font-size: 16px;
+  line-height: 1.7;
+  color: var(--ink-soft);
+  margin-bottom: 18px;
+}
+
+/* === VALUES === */
+.values {
+  background: var(--bone);
+}
+.values-head {
+  text-align: center;
+  margin-bottom: 80px;
+}
+.values-head .eyebrow { justify-content: center; }
+.values-head .eyebrow::before, .values-head .eyebrow::after {
+  content: '';
+  width: 32px;
+  height: 1px;
+  background: var(--amber);
+}
+.values-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 24px;
+}
+.value-card {
+  background: var(--paper);
+  padding: 44px 32px;
+  border: 1px solid var(--line);
+  transition: all .35s cubic-bezier(.2,.8,.2,1);
+}
+.value-card:hover {
+  border-color: var(--green-deep);
+  transform: translateY(-6px);
+  box-shadow: var(--shadow-strong);
+}
+.value-icon {
+  width: 56px;
+  height: 56px;
+  border-radius: 50%;
+  background: var(--green-soft);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: var(--green-deep);
+  margin-bottom: 24px;
+  transition: all .3s ease;
+}
+.value-card:hover .value-icon {
+  background: var(--green-deep);
+  color: var(--amber);
+}
+.value-icon svg { width: 26px; height: 26px; }
+.value-card h3 {
+  font-family: var(--display);
+  font-size: 24px;
+  font-weight: 500;
+  color: var(--green-deep);
+  letter-spacing: -0.01em;
+  margin-bottom: 14px;
+}
+.value-card p {
+  font-size: 15px;
+  line-height: 1.65;
+  color: var(--ink-soft);
+}
+
+/* === NUMBERS === */
+.numbers {
+  background: var(--green-deep);
+  color: var(--bone);
+  padding: 80px 0;
+}
+.numbers-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 0;
+}
+.number-item {
+  text-align: center;
+  padding: 30px 20px;
+  border-right: 1px solid rgba(247, 243, 236, 0.15);
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+.number-item:last-child { border-right: none; }
+.number-big {
+  font-family: var(--display);
+  font-size: clamp(48px, 6vw, 76px);
+  font-weight: 500;
+  color: var(--amber);
+  line-height: 1;
+  letter-spacing: -0.03em;
+}
+.number-label {
+  font-size: 12px;
+  letter-spacing: 0.18em;
+  text-transform: uppercase;
+  color: rgba(247, 243, 236, 0.7);
+}
+
+/* === COVERAGE === */
+.coverage { background: var(--paper); }
+.coverage-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 80px;
+  align-items: center;
+}
+.coverage-content .section-title { margin-bottom: 28px; }
+
+.coverage-list {
+  margin-top: 36px;
+}
+.coverage-item {
+  padding: 18px 0;
+  border-bottom: 1px solid var(--line);
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 20px;
+}
+.coverage-item:first-child { border-top: 1px solid var(--line); }
+.coverage-item strong {
+  font-family: var(--display);
+  font-size: 18px;
+  font-weight: 500;
+  color: var(--green-deep);
+  letter-spacing: -0.01em;
+}
+.coverage-item span {
+  font-size: 14px;
+  color: var(--ink-soft);
+  text-align: right;
+}
+
+.coverage-map {
+  background: linear-gradient(135deg, var(--green-soft) 0%, var(--bone) 100%);
+  padding: 40px;
+  height: 500px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+.map-illustration {
+  color: var(--green-deep);
+  width: 100%;
+  height: 100%;
+}
+.map-illustration svg { width: 100%; height: 100%; }
+
+/* === QUOTE BAND === */
+.quote-band {
+  background: var(--green-deep);
+  color: var(--bone);
+  padding: 100px 0;
+  position: relative;
+  overflow: hidden;
+}
+.quote-band::before {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background: radial-gradient(circle at 30% 50%, rgba(200, 136, 30, 0.08) 0%, transparent 60%);
+}
+.quote-band blockquote {
+  position: relative;
+  text-align: center;
+  max-width: 900px;
+  margin: 0 auto;
+}
+.quote-mark {
+  font-family: var(--display);
+  font-size: 140px;
+  line-height: 0.8;
+  color: var(--amber);
+  display: block;
+  margin-bottom: 20px;
+  font-weight: 500;
+}
+.quote-band p {
+  font-family: var(--display);
+  font-size: clamp(28px, 4vw, 44px);
+  font-weight: 500;
+  font-style: italic;
+  line-height: 1.3;
+  color: var(--bone);
+  letter-spacing: -0.01em;
+  margin-bottom: 30px;
+}
+.quote-band footer {
+  font-size: 14px;
+  letter-spacing: 0.2em;
+  text-transform: uppercase;
+  color: rgba(232, 196, 120, 0.9);
+  font-weight: 500;
+}
+
+/* === RESPONSIVE === */
+@media (max-width: 1024px) {
+  .story-grid { grid-template-columns: 1fr; gap: 50px; }
+  .story-img { height: 460px; }
+  .values-grid { grid-template-columns: 1fr 1fr; }
+  .numbers-grid { grid-template-columns: 1fr 1fr; }
+  .number-item { border-right: none; border-bottom: 1px solid rgba(247, 243, 236, 0.15); }
+  .number-item:nth-child(odd) { border-right: 1px solid rgba(247, 243, 236, 0.15); }
+  .number-item:nth-last-child(-n+2) { border-bottom: none; }
+  .coverage-grid { grid-template-columns: 1fr; gap: 50px; }
+  .coverage-map { height: 380px; }
+}
+@media (max-width: 600px) {
+  .values-grid { grid-template-columns: 1fr; }
+  .numbers-grid { grid-template-columns: 1fr; }
+  .number-item { border-right: none !important; }
+  .coverage-item { flex-direction: column; align-items: flex-start; gap: 4px; }
+  .coverage-item span { text-align: left; }
+}
